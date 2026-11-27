@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "type": "ego_stereo",
+  "id": "ego_example",
+  "camera_id": "ego",
+  "device_uuid": "REPLACE_ACTUAL_DEVICE_UUID",
+  "camera_hardware_serial": null,
+  "tracker_serial": "REPLACE_ACTUAL_TRACKER_SERIAL",
+  "reference_station": "REPLACE_ACTUAL_STATION_SERIAL",
+  "stations": ["REPLACE_ACTUAL_STATION_SERIAL"],
+  "keyframes_per_run": 24,
+  "runs": ["01", "02"],
+  "detector_profile": "ego_optimized_1200_v1",
+  "detector_profile_hardware_confirmed": false,
+  "stereo": {
+    "xml_file": "cam_para_cali.xml",
+    "left_optical_xml_index": 0,
+    "xml_camera0_video_half": "left"
+  },
+  "recorded_job_eye_order": "right_left",
+  "synchronization_search_bounds_seconds": [-30, 30],
+  "allow_scene_feature_return_validation": false,
+  "confirmations": {
+    "rig_rigid": false,
+    "board_fixed_within_run": false,
+    "board_fixed_across_runs": false,
+    "stations_fixed_across_runs": false
+  },
+  "excluded_keyframes_by_eye": {},
+  "robot_sources": {}
+}

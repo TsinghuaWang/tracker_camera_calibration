@@ -1,0 +1,29 @@
+# Input datasets, imported recordings, generated configs and results
+/datasets/
+/testdata*/
+/data/
+/results/
+/configs/generated/
+/.portable_roots.json
+/.cache/
+/log/
+/old/
+/old-C1/
+
+# Local environments, caches and captured media
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mplconfig/
+.DS_Store
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.jsonl
+*.npz
+*.log

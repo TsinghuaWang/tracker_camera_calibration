@@ -1,0 +1,46 @@
+{
+  "kind": "aprilgrid",
+  "dictionary": "DICT_APRILTAG_36h11",
+  "columns": 6,
+  "rows": 6,
+  "tag_id_range_inclusive": [
+    0,
+    35
+  ],
+  "marker_outer_black_edge_mm": 55.0,
+  "gap_between_outer_black_edges_mm": 16.5,
+  "pitch_mm": 71.5,
+  "active_extent_mm": [
+    412.5,
+    412.5
+  ],
+  "marker_border_bits": 2,
+  "board_coordinates": {
+    "origin": "tag 0 canonical corner 1, outer black boundary",
+    "x_axis": "toward increasing id by 1 (column)",
+    "y_axis": "toward increasing id by 6 (row)",
+    "z_axis": "right-handed cross product X cross Y, outward board normal",
+    "corner_order_xy_in_tag_size_units": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "id_layout": "id = row * 6 + column; x = column * pitch, y = row * pitch",
+    "units_in_output_transforms": "m"
+  },
+  "parameter_source": "User screenshot: AprilGrid AprilTag36h11, 6 columns, 6 rows, tag 55 mm, gap 16.5 mm",
+  "border_and_corner_layout_source": "Matched printed pattern and local synaexo AprilGrid generator: borderBits=2, tags rotated 180 degrees"
+}

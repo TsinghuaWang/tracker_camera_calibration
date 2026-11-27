@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "type": "gopro",
+  "id": "gopro_example",
+  "camera_id": "C2",
+  "camera_serial": "REPLACE_ACTUAL_CAMERA_SERIAL",
+  "tracker_serial": "REPLACE_ACTUAL_TRACKER_SERIAL",
+  "reference_station": "REPLACE_ACTUAL_STATION_SERIAL",
+  "stations": ["REPLACE_ACTUAL_STATION_SERIAL"],
+  "keyframes_per_run": 19,
+  "runs": ["01", "02"],
+  "intrinsics_file": "intrinsics.json",
+  "confirmations": {
+    "rig_rigid": false,
+    "board_fixed_within_run": false,
+    "board_fixed_across_runs": false,
+    "stations_fixed_across_runs": false
+  },
+  "robot_sources": {}
+}

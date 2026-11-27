@@ -1,0 +1,111 @@
+{
+  "rectification": {
+    "model": "opencv_fisheye",
+    "output_size": [
+      1920,
+      1080
+    ],
+    "balance": 1.0,
+    "fov_scale": 1.0,
+    "R_rectification": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "interpolation": "INTER_LINEAR",
+    "border_mode": "BORDER_CONSTANT, black",
+    "crop": false,
+    "preserve_source_images": true
+  },
+  "pose_estimation": {
+    "detection_domain": "original fisheye image",
+    "corner_refinement": "CORNER_REFINE_SUBPIX",
+    "corner_refinement_window_max_px": 5,
+    "corner_refinement_relative_cell_size": 0.7,
+    "corner_refinement_max_iterations": 100,
+    "corner_refinement_accuracy_px": 0.01,
+    "minimum_tags": 4,
+    "minimum_distinct_rows": 2,
+    "minimum_distinct_columns": 2,
+    "initialization": "IPPE planar candidates and ITERATIVE on fisheye-undistorted normalized rays",
+    "refinement": "scipy least_squares with original fisheye pixel reprojection, Huber loss",
+    "huber_scale_px": 2.0,
+    "homography_ransac_threshold_px_equivalent": 3.0,
+    "corner_outlier_threshold_px": 3.0,
+    "maximum_accepted_reprojection_rms_px": 2.0,
+    "transform_convention": "p_camera = T_camera_board @ p_board; p_board = T_board_camera @ p_camera",
+    "camera_axes": "OpenCV: +X right, +Y down, +Z forward",
+    "quaternion_order": "xyzw",
+    "aprilgrid_max_correction_bits": 2,
+    "ego_detection_mode": "multipass",
+    "ego_corner_merge": "median",
+    "ego_detection_passes": [
+      {
+        "name": "april_scale1",
+        "scale": 1.0,
+        "parameters": {
+          "cornerRefinementMethod": 3,
+          "perspectiveRemovePixelPerCell": 8,
+          "perspectiveRemoveIgnoredMarginPerCell": 0.3,
+          "aprilTagQuadSigma": 1.0
+        }
+      },
+      {
+        "name": "april_scale2",
+        "scale": 2.0,
+        "parameters": {
+          "cornerRefinementMethod": 3,
+          "perspectiveRemovePixelPerCell": 8,
+          "perspectiveRemoveIgnoredMarginPerCell": 0.3,
+          "aprilTagQuadSigma": 1.0
+        }
+      },
+      {
+        "name": "april_scale1_margin40",
+        "scale": 1.0,
+        "parameters": {
+          "cornerRefinementMethod": 3,
+          "perspectiveRemovePixelPerCell": 12,
+          "perspectiveRemoveIgnoredMarginPerCell": 0.4,
+          "aprilTagQuadSigma": 1.0
+        }
+      },
+      {
+        "name": "april_scale2_margin40",
+        "scale": 2.0,
+        "parameters": {
+          "cornerRefinementMethod": 3,
+          "perspectiveRemovePixelPerCell": 12,
+          "perspectiveRemoveIgnoredMarginPerCell": 0.4,
+          "aprilTagQuadSigma": 1.0
+        }
+      }
+    ],
+    "ego_experimental_decoder_bits": 5,
+    "ego_native_fallback_below_tags": 24
+  },
+  "process_boundary_check_images": true,
+  "quality_acceptance": {
+    "policy_id": "ego_two_thirds_corners_and_cross_run_position_std_v1",
+    "enabled": true,
+    "minimum_corner_fraction_numerator": 2,
+    "minimum_corner_fraction_denominator": 3,
+    "maximum_cross_run_position_std_3d_mm": 2.0,
+    "cross_run_position_std_definition": "Camera origin in the unchanged board frame, per optical eye and original keyframe ID. sqrt(trace(sample covariance)), denominator n-1, only corner-qualified formal-run PnP candidates; at least 2 valid runs. Reject that keyframe for all formal runs if above threshold or unassessable. No sample alignment or automatic outlier removal.",
+    "minimum_cross_run_valid_runs": 2,
+    "require_board_fixed_across_runs": true,
+    "count_definition": "Require detected and distinct geometrically retained physical corners >=ceil(total board corners*2/3); AprilGrid rows*columns*4. No projected, filled or duplicate observations."
+  }
+}

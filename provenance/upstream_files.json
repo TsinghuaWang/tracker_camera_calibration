@@ -1,0 +1,201 @@
+{
+  "note": "Original source was read-only. SHA256 records are relative and contain no dependency on the original filesystem.",
+  "files": [
+    {
+      "path": "assets/tracker_keyframe_axes.js",
+      "sha256": "b6d74e54c87f9eaff9b31d6b9752932b6c66dc140c26fabd31dcb70a67053a6d"
+    },
+    {
+      "path": "assets/tracker_pose_playback.js",
+      "sha256": "73416cea0906ab67c26f943c591f32d285e420c41dcae28fd883f5f5ca9c0af5"
+    },
+    {
+      "path": "configs/boards/aprilgrid_6x6_55mm.json",
+      "sha256": "53fd58fd5e99d3e4d238619a13c07d798a4ac9cbc639a19290fe5b1c3e99cb9e"
+    },
+    {
+      "path": "configs/camera_pose_defaults.json",
+      "sha256": "67cda82d480028a956c549a951462f50d17259f7779a21a393830d8b66ef41d7"
+    },
+    {
+      "path": "configs/cameras/ego/ego_camera_pose_defaults_1080_optimized_v1.json",
+      "sha256": "af71b1210fd6305d872023e83a3e567dfeac279fbcd37487a398a0f73eb266d7"
+    },
+    {
+      "path": "configs/cameras/ego/ego_camera_pose_defaults_1200_optimized_v1.json",
+      "sha256": "73b75e6cf20981b872ca3541fdc344fa03947f54cd46ee799baaa248874a82dc"
+    },
+    {
+      "path": "configs/cameras/ego/frozen_optimized_1080_v1.json",
+      "sha256": "b98d382794717d9dd31ca82cab56ad482b75521bd74307917818de8ac7748fff"
+    },
+    {
+      "path": "configs/cameras/ego/frozen_optimized_1200_v1.json",
+      "sha256": "c1dd4a2afc2d7e0999a27226a48383a7a18987d876af2d724b27cad53c828b8c"
+    },
+    {
+      "path": "scripts/add_tracker_keyframe_axes.py",
+      "sha256": "1690c8c72600e5b3a6c8a7e52cf234fa37e4032bbc1ba91b7a47b5e46b19547d"
+    },
+    {
+      "path": "scripts/add_tracker_playback.py",
+      "sha256": "3d03eaa19c09c330c1e7c0cf0e11388ea5c26994e8e5d74f2a3f42872c56fc13"
+    },
+    {
+      "path": "scripts/analyze_ego_stereo.py",
+      "sha256": "1f5a0ba2b68191c36462f38842453ccd5c3739f36873e9c725ef6b09f90f438f"
+    },
+    {
+      "path": "scripts/build_ego_results_catalog.py",
+      "sha256": "d15b070af1ab0a3615673b22401f70bd4fbbcbac270c8fede81f3e203966ca11"
+    },
+    {
+      "path": "scripts/build_ego_results_overview.py",
+      "sha256": "a9e39ceff49730483e1a30773eac5e4c7f79691b0fa6f7fd96cf1633dbb19437"
+    },
+    {
+      "path": "scripts/calibrate_handeye_world.py",
+      "sha256": "1ea49399bc9738b3c9f06fb17944e1212ced172129b4b81bc30d6729c2229df7"
+    },
+    {
+      "path": "scripts/calibrate_robot_tracker.py",
+      "sha256": "a8a3f1185b5970e6b8f44610761ec33c2a221b63f306ccce8b4516d41cd17061"
+    },
+    {
+      "path": "scripts/complete_c5_batch_report.py",
+      "sha256": "374ee2234d609280c71a2b84c08b8f89668936aa3318e794840fb98566d6058e"
+    },
+    {
+      "path": "scripts/ego_aprilgrid_detector.py",
+      "sha256": "78d7245314cb17a7bbeee44003095e572f98c970daccbcbc0b2b1376b454d71d"
+    },
+    {
+      "path": "scripts/ego_camera_pose_quality.py",
+      "sha256": "aa4ba38723722ef5af116a7ac39c6db3cbed6ee1439bb679a1d82e6826fcae16"
+    },
+    {
+      "path": "scripts/ego_frozen_optimized_profile.py",
+      "sha256": "136c83a7d696e7f3d7f4749b3a2f3d6a972067d029a283ff1c5a65329b431a96"
+    },
+    {
+      "path": "scripts/ego_handeye_pipeline.py",
+      "sha256": "f1eb37a6003b99ef6cbd47ad983d6ef65a096b307b45b172768ebabd26c0bafc"
+    },
+    {
+      "path": "scripts/explain_html_reports.py",
+      "sha256": "c406755a396fd358b2b0a4701e8a3f6aaef2741a463812e4b803b7d9c1d1becf"
+    },
+    {
+      "path": "scripts/handeye_pipeline.py",
+      "sha256": "7ea16c3e5004be0c2f2a62e143eb28e078fefad29346afdee12d13f93a82e7b6"
+    },
+    {
+      "path": "scripts/legacy_c1/calibrate_handeye_19.py",
+      "sha256": "d613e107d5228c2748378fd4ed5f8f6dc4f529e752253feff69b4400d82e1f77"
+    },
+    {
+      "path": "scripts/legacy_c1/calibrate_handeye_station.py",
+      "sha256": "efd738856c4b86f9e2b82c6822356d3afb522ee204d2039725536fc295c1a63a"
+    },
+    {
+      "path": "scripts/legacy_c1/estimate_camera_poses.py",
+      "sha256": "6002426c59857925f5b11e75df53fd60dbfd7c4c3a7d318de0ab633ee9eea60c"
+    },
+    {
+      "path": "scripts/legacy_c1/extract_static_keyframes.py",
+      "sha256": "3b6351f319bf95eb76163e312fb2dab9d0acedf275ca0be25504906fb41abfda"
+    },
+    {
+      "path": "scripts/legacy_c1/plot_tracker_station_trajectories.py",
+      "sha256": "386496edc7e4a98ff19e19c02db8f03408b1f9c64aafaec06df4aff59cef8dfa"
+    },
+    {
+      "path": "scripts/plot_report_style.py",
+      "sha256": "0c0e9339de3d90aec4f0105d467eb05ea6f0c2246823f073c5a73452aea7d70a"
+    },
+    {
+      "path": "scripts/plot_tracker_station_batch.py",
+      "sha256": "0790baae80a500249c0b08ffb45504f65f30e0d0108cc5f552bd14e89a5c60b8"
+    },
+    {
+      "path": "scripts/plot_tracker_world_batch.py",
+      "sha256": "a8e7d166c0fc295225a98ff19bd8ae1b66b1dde5d75dad0bef3b23fe6829f250"
+    },
+    {
+      "path": "scripts/prepare_ego_detection_camera_copy.py",
+      "sha256": "2eddf431f7a350471a7bb8cf2370c793b07f7d2ff87639bdb1fdbaff69a8d7bb"
+    },
+    {
+      "path": "scripts/render_ego_accepted_eye_report.py",
+      "sha256": "a4484df6cb03080f78dc4a2f2cebfed9f93cc24335a141b72fab79b864fee451"
+    },
+    {
+      "path": "scripts/render_ego_corner_observations.py",
+      "sha256": "4b8a5e06530f12667387f775af7c20c26e12ff1a37eed4fcbaed25365bc838d6"
+    },
+    {
+      "path": "scripts/report_ego_detection_evidence.py",
+      "sha256": "dff6249d15359c6c2534d8c593bc32ca5ec1c39010f7444681fc65faeba393c8"
+    },
+    {
+      "path": "scripts/report_ego_standard_sync.py",
+      "sha256": "44bfe14ba871275b2ea5eda0dfb33295850d0f13696362f471b08058bfbbf397"
+    },
+    {
+      "path": "scripts/report_ego_stereo_batch.py",
+      "sha256": "d834bb45251bd2f8514e49582f2f47d4897f8cab3125cac8214c4708f74269de"
+    },
+    {
+      "path": "scripts/report_handeye_single_batch.py",
+      "sha256": "f2bb312318a6f7536dfef44c85c1d62d8305c242d779ba2fab8237a6ce9f1ab7"
+    },
+    {
+      "path": "scripts/report_reviewed_batch.py",
+      "sha256": "fe0a7395859a99b3a19911bd1df01daa5a30edb919b705f35cda6b9fe3f06e71"
+    },
+    {
+      "path": "scripts/resolve_path.py",
+      "sha256": "c20288f4fef5a2fc900c5c611ec75779f9305d2cfc19240670c62e200a608062"
+    },
+    {
+      "path": "scripts/robot_tracker_single_run_view.py",
+      "sha256": "aac10c0ea3f8473af79e823dece5764fc1b85e7de99830cb23832cb2656ee380"
+    },
+    {
+      "path": "scripts/run_ego_stereo_batch.py",
+      "sha256": "f890f55beff1a71cd8e6f77220f4edfb5acd14bb4150da842c09e825f742419f"
+    },
+    {
+      "path": "scripts/run_unified_batch.py",
+      "sha256": "8c81e37b9bb19b10cd8a881fa17ad121af133c93c08660e2183ac529c6fecf03"
+    },
+    {
+      "path": "scripts/scan_stereo_scene_only.py",
+      "sha256": "ea26f4dce10d0ee392d97a262953da3ea793653dfda6ea6499ea0edf55a2d7ae"
+    },
+    {
+      "path": "scripts/unified_batch_report.py",
+      "sha256": "cc1eca5d6ffd81aed1dbe35f0db013ded690c85416638e2f148f550132359e14"
+    },
+    {
+      "path": "scripts/verify_ego_stereo_batch.py",
+      "sha256": "fe122e3f480b6c1245cbf8211cc8f37211bd2d715111e9f13abf573d62c5aca7"
+    },
+    {
+      "path": "scripts/verify_ego_stereo_eye_mapping.py",
+      "sha256": "a155f4ffebe6f0ee09ef30225500f8957ffc472c017dff9eac78cd32127eee4b"
+    },
+    {
+      "path": "scripts/verify_handeye_world.py",
+      "sha256": "e074f0f4b36ffb3651f8faf7652dc22e16ba2f32fd0e40fd235c6eef4ec5fabf"
+    },
+    {
+      "path": "scripts/verify_tracker_playback.py",
+      "sha256": "807d8578358b5b2e0abe65fa3221ea97968dd8b11bd1ca9696584b4e6bb7f1fa"
+    },
+    {
+      "path": "scripts/world_frame_markers.py",
+      "sha256": "b95e4bb3a7f0ce1b8ae1db020eaa164ebbb40e67efa325347f8a320b6df02bbe"
+    }
+  ]
+}

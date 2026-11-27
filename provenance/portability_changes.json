@@ -1,0 +1,24 @@
+{
+  "changes": {
+    "scripts/run_unified_batch.py": "OS-backed Unix/Windows lock and output-parent creation. Parallel scans, per-round GoPro qualification and a shared cohort for downstream calibration.",
+    "scripts/handeye_pipeline.py": "Rebase old runtime JSON paths in memory after moving the whole folder. Load the GoPro stopped-pose count and the selected cohort for native exports.",
+    "scripts/analyze_ego_stereo.py": "In-memory relocation mapping and report color cycling; detector function source unchanged. Captions state actual run count. Automatic batches use the dataset XML mapping and retain the recorded eye order for audit.",
+    "scripts/ego_handeye_pipeline.py": "Invoke the previously separate scene-only scan before new-data metric scanning.",
+    "scripts/scan_stereo_scene_only.py": "Accept either case of MP4 extension and require one video. Use the configured scan and stop settings.",
+    "scripts/legacy_c1/extract_static_keyframes.py": "GoPro frame selection uses actual video PTS. Tracker averaging uses the batch window clipped to the observed stop.",
+    "scripts/run_ego_stereo_batch.py": "Propagate each batch robot recording and skipped-disabled policy into optical-eye configs.",
+    "scripts/verify_ego_stereo_batch.py": "Use actual middle keyframe instead of assuming keyframe13.",
+    "scripts/verify_ego_stereo_eye_mapping.py": "Respect left optical eye having XML index 1; share the same-frame stereo geometry check with automatic input validation when XML video-half labels are absent.",
+    "scripts/report_handeye_single_batch.py": "Explain single-run pairwise repeatability as unassessable; portable reproduction commands.",
+    "scripts/calibrate_robot_tracker.py": "Replace original author Python executable in generated reproduction instructions with python.",
+    "scripts/legacy_c1/plot_tracker_station_trajectories.py": "Portable reproduction instruction; no numerical change.",
+    "scripts/add_tracker_playback.py": "Exclude live batch progress and launcher status JSON from scientific-file protection. Name the affected calibration file if a protected hash changes. Generic captions avoid assuming five runs or nineteen keyframes."
+  },
+  "frozen_algorithm_files_modified": false,
+  "new_modules": [
+    "run.py",
+    "scripts/portable_paths.py",
+    "scripts/portable_lock.py",
+    "scripts/verify_station_inputs.py"
+  ]
+}

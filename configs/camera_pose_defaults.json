@@ -1,0 +1,53 @@
+{
+  "rectification": {
+    "model": "opencv_fisheye",
+    "output_size": [
+      1920,
+      1080
+    ],
+    "balance": 1.0,
+    "fov_scale": 1.0,
+    "R_rectification": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "interpolation": "INTER_LINEAR",
+    "border_mode": "BORDER_CONSTANT, black",
+    "crop": false,
+    "preserve_source_images": true
+  },
+  "pose_estimation": {
+    "detection_domain": "original fisheye image",
+    "corner_refinement": "CORNER_REFINE_SUBPIX",
+    "corner_refinement_window_max_px": 5,
+    "corner_refinement_relative_cell_size": 0.7,
+    "corner_refinement_max_iterations": 100,
+    "corner_refinement_accuracy_px": 0.01,
+    "minimum_tags": 4,
+    "minimum_distinct_rows": 2,
+    "minimum_distinct_columns": 2,
+    "initialization": "IPPE planar candidates and ITERATIVE on fisheye-undistorted normalized rays",
+    "refinement": "scipy least_squares with original fisheye pixel reprojection, Huber loss",
+    "huber_scale_px": 1.0,
+    "homography_ransac_threshold_px_equivalent": 3.0,
+    "corner_outlier_threshold_px": 3.0,
+    "maximum_accepted_reprojection_rms_px": 2.0,
+    "transform_convention": "p_camera = T_camera_board @ p_board; p_board = T_board_camera @ p_camera",
+    "camera_axes": "OpenCV: +X right, +Y down, +Z forward",
+    "quaternion_order": "xyzw"
+  },
+  "process_boundary_check_images": true
+}

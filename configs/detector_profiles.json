@@ -1,0 +1,103 @@
+{
+  "ego_optimized_1080_v1": {
+    "camera_pose_defaults": "configs/cameras/ego/ego_camera_pose_defaults_1080_optimized_v1.json",
+    "frozen_optimized_profile": "configs/cameras/ego/frozen_optimized_1080_v1.json",
+    "adopted_processing_version": "ego_optimized_1080_v1_20261126",
+    "selected_processing_profile": {
+      "left_optical": "legacy_subpix_wide_3bit",
+      "right_optical": "legacy_subpix_wide_3bit"
+    },
+    "eyes": {
+      "left_optical": {},
+      "right_optical": {}
+    },
+    "applicability": "Explicitly select only after identifying the physical hardware; resolution alone is insufficient."
+  },
+  "ego_optimized_1200_v1": {
+    "camera_pose_defaults": "configs/cameras/ego/ego_camera_pose_defaults_1200_optimized_v1.json",
+    "frozen_optimized_profile": "configs/cameras/ego/frozen_optimized_1200_v1.json",
+    "adopted_processing_version": "ego_optimized_1200_v1_20261126",
+    "selected_processing_profile": {
+      "left_optical": "april_count_fallback_native",
+      "right_optical": "april_fourpass_native_fallback"
+    },
+    "eyes": {
+      "left_optical": {},
+      "right_optical": {
+        "pose_estimation_override": {
+          "detection_domain": "original fisheye image",
+          "corner_refinement": "CORNER_REFINE_SUBPIX",
+          "corner_refinement_window_max_px": 5,
+          "corner_refinement_relative_cell_size": 0.7,
+          "corner_refinement_max_iterations": 100,
+          "corner_refinement_accuracy_px": 0.01,
+          "minimum_tags": 4,
+          "minimum_distinct_rows": 2,
+          "minimum_distinct_columns": 2,
+          "initialization": "IPPE planar candidates and ITERATIVE on fisheye-undistorted normalized rays",
+          "refinement": "scipy least_squares with original fisheye pixel reprojection, Huber loss",
+          "huber_scale_px": 2.0,
+          "homography_ransac_threshold_px_equivalent": 3.0,
+          "corner_outlier_threshold_px": 3.0,
+          "maximum_accepted_reprojection_rms_px": 2.0,
+          "transform_convention": "p_camera = T_camera_board @ p_board; p_board = T_board_camera @ p_camera",
+          "camera_axes": "OpenCV: +X right, +Y down, +Z forward",
+          "quaternion_order": "xyzw",
+          "aprilgrid_max_correction_bits": 2,
+          "ego_detection_mode": "multipass",
+          "ego_corner_merge": "median",
+          "ego_detection_passes": [
+            {
+              "name": "april_scale1",
+              "scale": 1.0,
+              "parameters": {
+                "cornerRefinementMethod": 3,
+                "perspectiveRemovePixelPerCell": 8,
+                "perspectiveRemoveIgnoredMarginPerCell": 0.3,
+                "aprilTagQuadSigma": 1.0
+              }
+            },
+            {
+              "name": "april_scale2",
+              "scale": 2.0,
+              "parameters": {
+                "cornerRefinementMethod": 3,
+                "perspectiveRemovePixelPerCell": 8,
+                "perspectiveRemoveIgnoredMarginPerCell": 0.3,
+                "aprilTagQuadSigma": 1.0
+              }
+            },
+            {
+              "name": "april_scale1_margin40",
+              "scale": 1.0,
+              "parameters": {
+                "cornerRefinementMethod": 3,
+                "perspectiveRemovePixelPerCell": 12,
+                "perspectiveRemoveIgnoredMarginPerCell": 0.4,
+                "aprilTagQuadSigma": 1.0
+              }
+            },
+            {
+              "name": "april_scale2_margin40",
+              "scale": 2.0,
+              "parameters": {
+                "cornerRefinementMethod": 3,
+                "perspectiveRemovePixelPerCell": 12,
+                "perspectiveRemoveIgnoredMarginPerCell": 0.4,
+                "aprilTagQuadSigma": 1.0
+              }
+            },
+            {
+              "name": "native_subpix_fallback",
+              "scale": 1.0,
+              "parameters": {}
+            }
+          ],
+          "ego_experimental_decoder_bits": 5,
+          "ego_corner_position_preference_prefix": "april"
+        }
+      }
+    },
+    "applicability": "Explicitly select only after identifying the physical hardware; resolution alone is insufficient."
+  }
+}
